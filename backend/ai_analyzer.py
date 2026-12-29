@@ -58,7 +58,7 @@ def analyze_section_with_ai(segmented_data: dict, api_key: str = None) -> dict:
         # If Gemini API key present, call Google Generative AI
         import google.generativeai as genai
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-3.5-flash-lite')
+        model = genai.GenerativeModel('gemini-1.5-flash-lite')
         prompt1 = f"{SYSTEM_PROMPT}\n\nSECTIONS TO ANALYZE:\n"
         for head in headings:
             prompt1 += f"{head}\n"
